@@ -1,0 +1,7 @@
+.DS_Store
+.gemini/
+.agent/
+.agents/
+_agent/
+_agents/
+/tmp/
