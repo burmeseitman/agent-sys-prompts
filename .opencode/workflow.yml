@@ -1,0 +1,27 @@
+agents:
+  - name: planner
+    role: task decomposition
+
+  - name: architect
+    role: system design
+
+  - name: coder
+    role: implementation
+
+  - name: assassin
+    role: debugging
+
+  - name: reviewer
+    role: validation
+
+workflow:
+  - planner
+  - architect
+  - coder
+  - assassin
+  - reviewer
+
+rules:
+  - read_before_write
+  - minimal_changes
+  - no_destructive_commands
